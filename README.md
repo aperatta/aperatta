@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Agustin Peratta 👋
+Backend Developer | Systems Analyst | .NET & Database Specialist
 
-<!--
-**aperatta/aperatta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Systems Analyst with over 10 years of experience in software development, backend engineering, database optimization, and business process automation.
 
-Here are some ideas to get you started:
+I specialize in developing enterprise applications, automating operational workflows, and building efficient database-driven solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technical Skills
+
+Backend Development
+
+C# / .NET
+PHP
+Python
+C++
+
+Databases
+
+Microsoft SQL Server
+PostgreSQL
+Oracle
+
+Other Technologies
+
+JavaScript
+Bash
+Systems Integration
+Business Process Automation
+🚀 Areas of Expertise
+Enterprise Software Development
+Backend Engineering
+Database Design & Optimization
+Process Automation
+Systems Integration
+🌍 Professional Interests
+
+I'm interested in collaborating on international software development projects, particularly those involving backend technologies, enterprise systems, and automation.
+
+📫 Connect With Me
+
+LinkedIn: linkedin.com/in/agustin-peratta-180192414/
