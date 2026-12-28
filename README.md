@@ -9,29 +9,31 @@ I specialize in developing enterprise applications, automating operational workf
 
 Backend Development
 
-C# / .NET
-PHP
-Python
-C++
+- C# / .NET
+- PHP
+- Python
+- C++
 
 Databases
 
-Microsoft SQL Server
-PostgreSQL
-Oracle
+- Microsoft SQL Server
+- PostgreSQL
+- Oracle
 
 Other Technologies
 
-JavaScript
-Bash
-Systems Integration
-Business Process Automation
+- JavaScript
+- Bash
+- Systems Integration
+- Business Process Automation
+
 🚀 Areas of Expertise
-Enterprise Software Development
-Backend Engineering
-Database Design & Optimization
-Process Automation
-Systems Integration
+- Enterprise Software Development
+- Backend Engineering
+- Database Design & Optimization
+- Process Automation
+- Systems Integration
+
 🌍 Professional Interests
 
 I'm interested in collaborating on international software development projects, particularly those involving backend technologies, enterprise systems, and automation.
